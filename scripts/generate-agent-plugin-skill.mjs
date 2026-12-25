@@ -1,7 +1,7 @@
 // Copyright (c) Meta Platforms, Inc. and affiliates.
 
 /**
- * Generates `plugins/astryx/skills/astryx/SKILL.md`, the agent plugin's skill,
+ * Generates `plugins/astryx-codex/skills/astryx/SKILL.md`, the agent plugin's skill,
  * from `renderComputerAgentText`, so the Claude Code and Codex plugins share
  * the same guidance the computer-level skill uses (spec AST-081 FR8, FR13).
  *
@@ -22,7 +22,7 @@ const REPO_ROOT = path.resolve(SCRIPT_DIR, '..');
 export const PLUGIN_SKILL_FILE = path.join(
   REPO_ROOT,
   'plugins',
-  'astryx',
+  'astryx-codex',
   'skills',
   'astryx',
   'SKILL.md',

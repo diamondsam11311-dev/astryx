@@ -8,7 +8,7 @@
     {
       "name": "astryx",
       "displayName": "Astryx",
-      "source": "./plugins/astryx",
+      "source": "./plugins/astryx-codex",
       "description": "Tells coding agents that Astryx is available through the astryx command, when to use it, and where to start.",
       "category": "development",
       "keywords": ["astryx", "design-system", "ui"]
